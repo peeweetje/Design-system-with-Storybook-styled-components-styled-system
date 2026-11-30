@@ -1,0 +1,18 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@theme",
+      "description": {
+        "kind": "markdown",
+        "value": "Defines Tailwind CSS theme variables."
+      },
+      "references": [
+        {
+          "name": "Tailwind CSS theme variables",
+          "url": "https://tailwindcss.com/docs/theme"
+        }
+      ]
+    }
+  ]
+}
