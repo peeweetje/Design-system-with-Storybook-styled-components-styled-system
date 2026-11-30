@@ -1,1 +1,0 @@
-import{n as e}from"./chunk-BneVvdWh.js";import{t}from"./react-BAD__K-r.js";var n=e((()=>{t()}));export{n as t};

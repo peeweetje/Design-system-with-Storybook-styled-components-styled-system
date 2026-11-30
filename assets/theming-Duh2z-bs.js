@@ -1,0 +1,1 @@
+import{_ as e,c as t}from"./theming-BwtQk4Ty.js";t();export{e as color};

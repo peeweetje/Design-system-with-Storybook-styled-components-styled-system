@@ -1,0 +1,1 @@
+import"./chunk-W22LQPXL-DYMxp18P.js";import{it as e,rt as t}from"./components-D_lvgXho.js";e();export{t as createCopyToClipboardFunction};
