@@ -1,1 +1,0 @@
-import{_ as e,c as t}from"./theming-aoEUErc5.js";t();export{e as color};
